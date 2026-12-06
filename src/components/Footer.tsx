@@ -53,7 +53,7 @@ export function Footer() {
 
       <div className="flex flex-col gap-10">
         <div className="flex items-start justify-between w-full max-[800px]:flex-col max-[800px]:gap-4">
-          <p className="text-[1rem] font-[325] text-white max-[800px]:mb-6 max-w-[40%]">
+          <p className="text-[1rem] font-[325] text-white max-[800px]:mb-6 w-[40%] max-[800px]:w-full">
             {t("description")}
           </p>
 

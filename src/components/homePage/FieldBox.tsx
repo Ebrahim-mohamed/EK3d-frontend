@@ -14,11 +14,11 @@ export function FieldBox({
   const isReversed = num % 2 !== 0;
 
   return (
-    <div className="w-full grid grid-cols-2 max-[700px]:grid-cols-1 overflow-hidden rounded-2xl bg-[#111111] min-h-[28rem]">
+    <div className="w-full grid  grid-cols-2 max-[700px]:grid-cols-1 overflow-hidden rounded-2xl bg-[#111111] min-h-[28rem]">
       {/* IMAGE */}
       <div
         className={`
-          relative
+          relative border border-white
           min-h-[28rem]
           max-[700px]:min-h-[20rem]
           ${isReversed ? "order-2 max-[700px]:order-1" : "order-1"}

@@ -11,7 +11,7 @@ export function ServicesSection() {
           redText={ts("smallHead")}
           whiteText={ts("head")}
         />
-        <div className="max-w-[40%] min-[700px]:pt-[2rem] max-[700px]:max-w-[100%] max-[700px]:text-center flex flex-col ">
+        <div className="max-w-[40%] min-[700px]:pt-[2rem] max-[700px]:max-w-[100%] max-[700px]:text-left flex flex-col ">
           <p className=" text-white text-[1rem] leading-[160%] font-normal mb-14">
             {ts("des")}
           </p>

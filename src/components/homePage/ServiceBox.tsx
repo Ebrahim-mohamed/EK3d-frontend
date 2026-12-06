@@ -15,7 +15,7 @@ export function ServiceBox({
   return (
     <Link
         href={`${locale}/projects/${cat}`}
-      className={`  bg-cover bg-no-repeat text-white bg-center min-h-[30rem] rounded-2xl  items-center justify-center  p-6 flex flex-col  relative`}
+      className={`  bg-cover bg-no-repeat text-white border border-white bg-center min-h-[30rem] rounded-2xl  items-center justify-center  p-6 flex flex-col  relative`}
       style={{ backgroundImage: `url(/home/${img}.png)` }}
     >
       <div
